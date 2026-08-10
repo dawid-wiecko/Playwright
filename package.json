@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "description": "Testing UI with Playwright and TypeScript",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "lint": "eslint ."
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/dawid-wiecko/Playwright.git"
@@ -17,7 +19,11 @@
   },
   "homepage": "https://github.com/dawid-wiecko/Playwright#readme",
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.59.1",
-    "@types/node": "^25.5.2"
+    "@types/node": "^25.9.5",
+    "eslint": "^10.8.1",
+    "eslint-plugin-playwright": "^2.11.0",
+    "typescript-eslint": "^8.67.0"
   }
 }
